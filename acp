@@ -1,0 +1,22 @@
+# --- Step 1: Set up the original numbers ---
+a = 10
+b = 20
+c = 30
+
+print("--- Before the Swap ---")
+print("a =", a)
+print("b =", b)
+print("c =", c)
+print()
+
+# --- Step 2: The 3-way swap logic ---
+temp = c   # 1. Save c's value (30) safely into temp
+c = b      # 2. Move b's value (20) into c
+b = a      # 3. Move a's value (10) into b
+a = temp   # 4. Move temp's saved value (30) into a
+
+# --- Step 3: Print the updated numbers ---
+print("--- After the Swap ---")
+print("a =", a)
+print("b =", b)
+print("c =", c)
